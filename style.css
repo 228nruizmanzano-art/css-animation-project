@@ -89,3 +89,14 @@ p {
         text-shadow: 0 0 25px gold;
     }
 }
+.gift-button {
+    font-size: 60px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+}
+
+.gift-button:hover {
+    transform: scale(1.3);
+}
