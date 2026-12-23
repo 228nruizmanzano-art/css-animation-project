@@ -1,0 +1,91 @@
+body {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    overflow: hidden;
+}
+
+h1 {
+    color: gold;
+    font-size: 55px;
+    margin-top: 50px;
+    animation: glow 2s infinite alternate;
+}
+
+p {
+    font-size: 22px;
+}
+
+.lights {
+    font-size: 35px;
+    margin-top: 30px;
+    animation: glow 1s infinite alternate;
+}
+
+.tree {
+    font-size: 180px;
+    margin-top: 20px;
+    animation: move 3s infinite;
+}
+
+.presents {
+    font-size: 50px;
+    animation: bounce 2s infinite;
+}
+
+.snow {
+    position: absolute;
+    top: -30px;
+    font-size: 30px;
+    animation: fall 5s infinite;
+}
+
+.snow1 { left: 10%; }
+.snow2 { left: 25%; animation-delay: 1s; }
+.snow3 { left: 40%; animation-delay: 2s; }
+.snow4 { left: 60%; animation-delay: 3s; }
+.snow5 { left: 80%; animation-delay: 1s; }
+.snow6 { left: 95%; animation-delay: 2s; }
+
+@keyframes fall {
+    from {
+        top: -30px;
+    }
+    to {
+        top: 100vh;
+    }
+}
+
+@keyframes move {
+    0% {
+        transform: rotate(-5deg);
+    }
+    50% {
+        transform: rotate(5deg);
+    }
+    100% {
+        transform: rotate(-5deg);
+    }
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px gold;
+    }
+    to {
+        text-shadow: 0 0 25px gold;
+    }
+}
